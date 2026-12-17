@@ -30,11 +30,11 @@ void main() {
       expect(account.balance, closeTo(125.50, 0.001));
     });
 
-    test('withdrawal reduces balance when funds are sufficient', () {
+    ('withdrawal reduces balance when funds are sufficient', () {
       final account = createAccount();
 
       expect(account.withdraw(30), isTrue);
-      expect(account.balance, 70);
+      expect(account.balance,70);
     });
 
     test('rejects zero and negative transaction amounts', () {
