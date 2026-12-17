@@ -159,7 +159,7 @@ void closeAccount(List<BankAccount> accounts) {
     print(AppConstants.accountClosedMessage);
     return;
   }
-  if (account.balance == 0) {
+  if (account.balance != 0) {
     print('Transfer or withdraw the remaining balance before closing this account.');
     return;
   }
